@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://hrd-dev.buu.ac.th",
+      "localStorage": [
+        {
+          "name": "access_token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ODAwMDAxIiwiZW1haWwiOiJzdXBlcmFkbWluIiwiaWF0IjoxNzU2OTE5MDcyLCJleHAiOjE3NTY5Mjk4NzJ9.rXUaqhd1MzIeKkYQJaus2h3thxjwa79tGMIKm5JFCjw"
+        }
+      ]
+    }
+  ]
+}
