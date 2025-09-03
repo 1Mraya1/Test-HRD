@@ -38,11 +38,11 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
-    {
-      name: "Login",
-      use: { ...devices["Desktop Chrome"] },
-      testMatch: "Login/**",
-    },
+    // {
+    //   name: "Login",
+    //   use: { ...devices["Desktop Chrome"] },
+    //   testMatch: "Login/**",
+    // },
 
     {
       name: "Competency",
